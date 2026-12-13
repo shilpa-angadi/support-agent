@@ -1,8 +1,24 @@
 # support-agent
 
+[![CI](https://github.com/shilpa-angadi/support-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/shilpa-angadi/support-agent/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A **keyless** support-ticket router. It classifies a ticket's **intent**, retrieves the best
 **knowledge-base article** by keyword overlap, and drafts a **templated reply** — no model, no
 embeddings, deterministic — measured by **routing accuracy** on labelled tickets.
+
+## Demo
+
+<img src="assets/demo.svg" alt="support-agent demo" width="720">
+
+```console
+$ uv run supportagent reply "I can't log in, I'm locked out"
+intent:  password_reset
+article: password
+reply:   Thanks for reaching out about resetting your password. Use the 'Forgot password' link on the sign-in page; the reset email arrives within a few minutes.
+```
+
+A ticket routed to an intent and KB article, with a templated reply.
+
 
 ## How it works
 
